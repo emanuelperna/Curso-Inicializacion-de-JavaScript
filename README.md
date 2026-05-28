@@ -59,3 +59,9 @@
 ---
 
 > 💡 **Tip:** JavaScript es el único lenguaje que corre nativamente en el navegador. Dominarlo es clave para convertirte en desarrollador web frontend — y con Node.js, también backend.
+
+---
+
+## 📄 Licencia ®
+
+Este repositorio es de uso educativo. Contenido del **Curso JavaScript 2025**.
